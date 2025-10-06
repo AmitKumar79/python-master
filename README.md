@@ -1,2 +1,2 @@
-# python-master
-Auto-generated for local rebuild.
+# Python Master
+Core Python → Data → AI foundations.
